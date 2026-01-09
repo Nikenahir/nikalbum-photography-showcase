@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    font-family:  'Roboto', sans-serif;
+}
+
+.main{
+    width: 100%;
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)), url('assets/cameraman.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav{
+    width: 100%;
+    height: 60px;
+    background: white;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 80px;
+    position: fixed;
+    top:0;
+    z-index: 10;
+}
+
+.logo{
+    font-family: 'Sreda', sans-serif;
+    font-size: 2.5em;
+}
+.logo span{
+    color:#e74c3c;
+}
+.menu a{
+    text-decoration:none ;
+    color: black;
+    padding: 10px 20px;
+    /* font-family:  'Josefin Sans', sans-serif; */
+    font-size: 20px;
+}
+.home{
+    color: #e74c3c;
+}
+.menu a:hover{
+    color: #e74c3c;
+}
+.icon i{
+    font-size: 20px;
+}
+.icon i:hover{
+    color :#e74c3c
+}
+.icon a{
+    text-decoration: none;
+    background: #e74c3c;
+    color: white;
+    padding:10px 20px;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+.text{
+    color: white;
+    max-width: 700px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+
+#camera{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.text h1{
+    /* font-family: 'josefin sans' sans-serif; */
+    font-size: 2em;
+    line-height: 1.3em;
+    letter-spacing: 0em;
+}
+.text input{
+    width: 45%;
+    height: 38px;
+    padding: 6px 12px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.text button{
+    height: 38px;
+    width: 30%;
+    background: #e74c3c;
+    color: white;
+    padding: 6px 16px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+.filter-gallery{
+    padding: 70px;
+}
+.gallery-menu{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.gallery-menu ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 20px 0px;
+    font-size: 20px;
+    font-weight: bold;
+    padding : 10px 20px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    text-align: center;
+}
+.gallery-menu ul li:hover{
+    color:white;
+    background-color: #e74c3c;
+    border-radius: 8px;
+}
+.active{
+    color:white;
+    background-color: #e74c3c;
+    border-radius: 8px;
+}
+.item img{
+    width: 100px;
+    height: 100px;
+}
+.gallery-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    
+}
+.gallery-item .item{
+    width: 350px;
+    height: 350px;
+    float: left;
+    margin: 10px;
+    
+}
+
+.item img {
+    width: 100%; 
+    height: 100%;
+    /* object-fit:cover;  */
+    border-radius: 10px;
+}
+.member{
+    width:100%;
+    padding:20px 100px;
+}
+.member-info{
+    text-align: center;
+}
+.member-info h1{
+    font-size: 2.5em;
+}
+.member-info h1 span {
+    color: #e74c3c;
+}
+.member-card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+}
+.member-card{
+    text-align: center;
+    padding-top:50px ;
+    width: 650px;
+    margin:auto;
+}
+
+.member-card p{
+    margin: 20px 0px;
+    line-height: 2em;
+}
+.m-imges{
+    width: 100%;
+    display: flex;
+    margin: 20px 0px;
+    overflow: hidden;
+}
+
+.m-imges img{
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+}
+.m-imges img:hover{
+    transform: scale(1.5)
+}
+footer{
+    width: 100%;
+    background: #262626;
+    padding: 50px 100px;
+}
+.newsletter{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+}
+.newsletter> div{
+    flex-basis: 50%;
+}
+.ntext{
+    text-align: right;
+}
+.newsletter h2{
+    font-size: 2em;
+}
+.newsletter p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.newsletter label{
+    position: relative;
+}
+.newsletter input{
+    padding: 20px;
+    width: 70%;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+.newsletter button{
+    position: absolute;
+    right: 0;
+    padding: 20px;
+    width: 30%;
+    background:#e74c3c;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 0 8px 8px 0;
+}
+.f-contect{
+    color: white;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:3em;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.f-contect>div{
+    flex-basis: 20%;
+}
+.f-contect p{
+    line-height: 2em;
+    font-size: 20px;
+    color: gray;
+    cursor: pointer;
+}
+.f-contect p:hover{
+    color:white
+}
+.f-contect i{
+    background: white;
+    color: black;
+    padding: 5px;
+    font-size: 25px;
+    margin: 20px 5px;
+    border-radius: 50%;
+    transition: o.4s ease;
+    text-align: center;
+    justify-content: center;
+}
+.f-contect i:hover{
+    background: transparent;
+    color:white;
+    border: 1px solid white;
+}

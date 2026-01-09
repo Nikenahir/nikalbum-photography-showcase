@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NikAlbum</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet">
+
+   </head>
+<body>
+    <header class="main">
+        <nav>
+            <div class="logo"> <span>Nik</span>Album</div>
+            <div class="menu">
+                <a class="home" href="#home" style="color:#e74c3c;">Home</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="loginpage">Login</a>
+            </div>
+        </nav>
+        <section class="text">
+            <i class="fa fa-camera" id="camera"></i>
+            <h1 data-aos="fade-up">Capturing the moments that<br> captivate your heart...</h1>
+            <input type="text" name="" placeholder="Search here.">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </section>
+    </header>
+    <section class="filter-gallery">
+        <div class="gallery-menu">
+            <ul>
+                <li class="active" data-filter="*">All</li>
+                <li data-filter="nature">Nature</li>
+                <li data-filter="sport">Sport</li>
+                <li data-filter="wedding">Wedding</li>
+            </ul>
+        </div>
+        <div class="gallery-item">
+            <div class="item nature" data-aos="flip-left" data-aos-offset="100" data-aos-delay="100">
+                <img src="./assets/n1.jpg">
+            </div>
+            <div class="item wedding" data-aos="flip-left" data-aos-offset="100" data-aos-delay="200">
+                <img src="./assets/w1.jpg">
+            </div>
+            <div class="item sport"data-aos="flip-left" data-aos-offset="100" data-aos-delay="300">
+                <img src="./assets/s1.jpg">
+            </div>
+            <div class="item wedding" data-aos="zoom-in" data-aos-delay="100">
+                <img src="./assets/w2.jpg">
+            </div>
+            <div class="item sport"data-aos="zoom-in" data-aos-delay="200">
+                <img src="./assets/s2.jpg">
+            </div>
+            <div class="item nature"data-aos="zoom-in" data-aos-delay="300">
+                <img src="./assets/n2.jpg">
+            </div>
+            <div class="item nature"data-aos="zoom-in" data-aos-delay="100">
+                <img src="./assets/n3.jpg">
+            </div>
+            <div class="item wedding"data-aos="zoom-in" data-aos-delay="200">
+                <img src="./assets/w3.jpg">
+            </div>
+            <div class="item sport"data-aos="zoom-in" >
+                <img src="./assets/s3.jpg">
+            </div>
+        </div>
+    </section>
+    <section class="member">
+        <div class="member-info"data-aos="zoom-in-up" data-aos-offset="100" data-aos-delay="120">
+            <h1>Our <span>Informations</span></h1>
+            <p>What our member says..</p>
+        </div>
+        <div class="member-card"data-aos="zoom-in-down" data-aos-offset="100" data-aos-delay="250">
+            <img src="./assets/cameraman.jpg">
+            <p> 
+                Welcome to a visual journy where every frame tells a story. this gallery showcase cinematic photoraphy captured with precision,creavity, and emtion. From portraits and events to landscapes and cinamatic shots, each image reflects a passion for light. 
+            </p>
+            <h2> Niken Ahir</h2>
+        </div>
+        <div class="m-imges" data-aos="zoom-in" data-aos-offset="100" data-aos-delay="120">
+            <img src="./assets/i1.jpg">
+            <img src="./assets/i2.jpg">
+            <img src="./assets/i3.jpg">
+            <img src="./assets/i4.jpg">
+            <img src="./assets/i5.jpg">
+            <img src="./assets/i6.jpg">
+        </div>
+    </section>
+    <footer>
+        <div class="newsletter">
+            <div class="subscribe"data-aos="fade-up" data-aos-offset="200" data-aos-delay="120">
+                <h2>Subscribe our newsletter</h2>
+                <p>We,re a team of non-cynics who truly care for our work.</p>
+            </div>
+            <div class="ntext" data-aos="fade-up-right" data-aos-offset="200" data-aos-delay="120">
+                <label>
+                    <input type="text "name="" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </label>
+            </div>
+        </div>
+        <div class="f-contect" data-aos="zoom-in-up" data-aos-offset="100" data-aos-delay="120">
+            <div class="information">
+                <h2>Information</h2>
+                <p>We're a team who truly care for our work.</p>
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-telegram"></i>
+            </div>
+            <div class="usful-links">
+                <h2>Useful-Links</h2>
+                <p>About us</p>
+                <p>Blog posts</p>
+                <p>Pricing plans</p>
+            </div>
+            <div class="details">
+                <h2>Details</h2>
+                <p>Photographers</p>
+                <p>Gallery</p>
+                <p>Pricing plans</p>
+            </div>
+            <div class="help-support">
+                <h2>Help & Support</h2>
+                <p>Privacy policy</p>
+                <p>Technical support</p>
+                <p>Customer care</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+<script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
